@@ -1,0 +1,129 @@
+{
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0;
+}
+ 
+body {
+  border-top: 10px solid #576aa9;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.25;
+  padding: 80px;
+}
+ 
+h2 {
+  color: #576aa9;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 14px;
+  border-bottom: 2px solid #38024b;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+  margin-top: 16px;
+}
+ 
+h3 {
+  font-size: 18px;
+  font-weight: 800;
+}
+ 
+h3 + p {
+  font-size: 14px;
+}
+ 
+h4 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-top: 16px;
+}
+ 
+h4 + p {
+  font-size: 14px;
+}
+ 
+ul {
+  list-style: disc;
+  list-style-position: inside;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+ 
+ul li {
+  margin-bottom: 8px;
+}
+ 
+ul li::marker {
+  color: #576aa9;
+}
+ 
+/* Header */
+ 
+header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+ 
+header h1 {
+  font-size: 36px;
+  color: #576aa9;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+ 
+header p {
+  font-size: 20px;
+  line-height: 1;
+}
+ 
+header div {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+ 
+header ul {
+  list-style: none;
+  margin: 16px 0;
+}
+ 
+header ul li {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+ 
+header ul li a {
+  color: #1a1a1a;
+  text-decoration-color: #576aa9;
+  text-underline-offset: 4px;
+}
+ 
+/* Main */
+ 
+main {
+  display: flex;
+  gap: 40px;
+  margin: 40px 0 80px;
+}
+ 
+main aside {
+  width: 30%;
+}
+ 
+main article {
+  width: 70%;
+}
+ 
+/* Footer */
+ 
+footer p {
+  text-align: center;
+  color: #576aa9;
+  padding-top: 40px;
+  border-top: 2px solid #576aa9;
+}
